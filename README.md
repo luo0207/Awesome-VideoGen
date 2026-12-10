@@ -15,6 +15,8 @@ This collection is updated continuously. Suggestions and pull requests are welco
   - [3.1 Coding World Models](#31-coding-world-models)
   - [3.2 Game Agents](#32-game-agents)
   - [3.3 Agentic Scene Generation](#33-agentic-scene-generation)
+- [4 Long Video Generation](#4-long-video-generation)
+  - [4.1 Memory Mechanisms](#41-memory-mechanisms)
 
 ---
 
@@ -57,3 +59,11 @@ This collection is updated continuously. Suggestions and pull requests are welco
 - **SceneAgent: A Multi-Agent Framework for Portable Game Scene Generation** (2026-11-13)  
   [Paper](https://arxiv.org/pdf/2611.17821) | [Project](https://xingyi-li.github.io/sceneagent/)  
   **TL;DR:** Builds portable game scenes with coordinated agents and reusable layout and content skills.
+
+## 4 Long Video Generation
+
+### 4.1 Memory Mechanisms
+
+- **ARMem: Autoregressive Latent Memory for Streaming Video Generation** (2026-12-08)  
+  [Paper](https://arxiv.org/pdf/2612.12341) | [Code](https://github.com/wangruoyu02/ARMem)  
+  **TL;DR:** Jointly denoises video and memory tokens to carry a compact, evolving memory across video segments.

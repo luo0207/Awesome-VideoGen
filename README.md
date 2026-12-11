@@ -17,6 +17,7 @@ This collection is updated continuously. Suggestions and pull requests are welco
   - [3.3 Agentic Scene Generation](#33-agentic-scene-generation)
 - [4 Long Video Generation](#4-long-video-generation)
   - [4.1 Memory Mechanisms](#41-memory-mechanisms)
+  - [4.2 Autoregressive Training](#42-autoregressive-training)
 
 ---
 
@@ -67,3 +68,13 @@ This collection is updated continuously. Suggestions and pull requests are welco
 - **ARMem: Autoregressive Latent Memory for Streaming Video Generation** (2026-12-08)  
   [Paper](https://arxiv.org/pdf/2612.12341) | [Code](https://github.com/wangruoyu02/ARMem)  
   **TL;DR:** Jointly denoises video and memory tokens to carry a compact, evolving memory across video segments.
+
+### 4.2 Autoregressive Training
+
+- **Self Gradient Forcing: Native Long Video Extrapolation** (2026-07-22)  
+  [Paper](https://arxiv.org/pdf/2607.20368) | [Project](https://zhuang2002.github.io/SelfGradientForcing/) | [Code](https://github.com/zhuang2002/Self_Gradient_Forcing)  
+  **TL;DR:** Recomputes historical keys and values in a second pass so losses on later frames train how earlier chunks are encoded.
+
+- **SGF+: Decoupling Gradient Flows for Autoregressive Video Generation** (2026-10-07)  
+  [Paper](https://arxiv.org/pdf/2610.10429) | [Project](https://zihan-su.github.io/self-gradient-forcing-plus/) | [Code](https://github.com/Zihan-Su/Self_Gradient_Forcing_Plus)  
+  **TL;DR:** Trains separate parameters for context writing and denoising under the same generation objective to reduce gradient interference.

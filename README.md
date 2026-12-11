@@ -84,4 +84,11 @@ This collection is updated continuously. Suggestions and pull requests are welco
 
 - **SGF+: Decoupling Gradient Flows for Autoregressive Video Generation** (2026-10-07)  
   [Paper](https://arxiv.org/pdf/2610.10429) | [Project](https://zihan-su.github.io/self-gradient-forcing-plus/) | [Code](https://github.com/Zihan-Su/Self_Gradient_Forcing_Plus)  
-  **TL;DR:** Trains separate parameters for context writing and denoising under the same generation objective to reduce gradient interference.
+
+  <details>
+  <summary><strong>TL;DR:</strong> Trains separate parameters for context writing and denoising under the same generation objective to reduce gradient interference.</summary>
+
+  1. **梯度冲突。** SGF 用同一套参数写入历史 KV cache 和对当前 chunk 去噪。SGF+ 的作者发现，这两条路径对共享参数的梯度经常指向相互冲突的方向。
+  2. **参数拆分。** SGF+ 给历史 KV 写入和当前 chunk 去噪各用一套参数。主实验使用两套完整的学生 DiT 参数，仍用同一个生成 loss 联合训练。
+
+  </details>

@@ -67,7 +67,14 @@ This collection is updated continuously. Suggestions and pull requests are welco
 
 - **ARMem: Autoregressive Latent Memory for Streaming Video Generation** (2026-12-08)  
   [Paper](https://arxiv.org/pdf/2612.12341) | [Code](https://github.com/wangruoyu02/ARMem)  
-  **TL;DR:** Jointly denoises video and memory tokens to carry a compact, evolving memory across video segments.
+
+  <details>
+  <summary><strong>TL;DR:</strong> Jointly denoises video and memory tokens to carry a compact, evolving memory across video segments.</summary>
+
+  1. **用递归更新的 memory 表示中间历史。** 每个 chunk 读取旧 memory，同时生成当前视频和新 memory，再把新 memory 传给下一个 chunk。
+  2. **用身份重建 loss 鼓励 memory 保留人物身份。** 给同一人物的人体或头部裁剪图 latent 加噪，以旧 memory 为唯一的历史条件，训练模型恢复裁剪图。这个辅助任务在第一阶段按概率启用。
+
+  </details>
 
 ### 4.2 Autoregressive Training
 

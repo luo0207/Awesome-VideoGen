@@ -73,12 +73,14 @@ This collection is updated continuously. Suggestions and pull requests are welco
 
 - **Self Gradient Forcing: Native Long Video Extrapolation** (2026-07-22)  
   [Paper](https://arxiv.org/pdf/2607.20368) | [Project](https://zhuang2002.github.io/SelfGradientForcing/) | [Code](https://github.com/zhuang2002/Self_Gradient_Forcing)  
-  **TL;DR:** Recomputes historical keys and values in a second pass so losses on later frames train how earlier chunks are encoded.
 
-  **阅读笔记**
+  <details>
+  <summary><strong>TL;DR:</strong> Recomputes historical keys and values in a second pass so losses on later frames train how earlier chunks are encoded.</summary>
 
   1. **解决的问题。** Self Forcing 把历史 KV cache 当作固定输入。后续 chunk 的 loss 能训练当前 chunk 怎么读历史，但沿缓存这条路径，梯度传不回之前把 clean latent 写成 K、V 的计算。SGF 在第二遍重算历史 K、V，补上了这条路径。
   2. **实现方法。** 第一遍按顺序生成，不建反向计算图，保存生成的 clean context 和选定去噪步的 noisy latent。第二遍固定 clean context，重新计算历史 K、V，并用保存的 noisy latent 并行计算各 chunk 在选定步的预测。这样，后续 loss 能训练历史 KV 的写入，同时省去对整条串行生成过程的反传。
+
+  </details>
 
 - **SGF+: Decoupling Gradient Flows for Autoregressive Video Generation** (2026-10-07)  
   [Paper](https://arxiv.org/pdf/2610.10429) | [Project](https://zihan-su.github.io/self-gradient-forcing-plus/) | [Code](https://github.com/Zihan-Su/Self_Gradient_Forcing_Plus)  

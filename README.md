@@ -15,6 +15,7 @@ This collection is updated continuously. Suggestions and pull requests are welco
   - [3.1 Coding World Models](#31-coding-world-models)
   - [3.2 Game Agents](#32-game-agents)
   - [3.3 Agentic Scene Generation](#33-agentic-scene-generation)
+  - [3.4 Memory Mechanisms](#34-memory-mechanisms)
 - [4 Long Video Generation](#4-long-video-generation)
   - [4.1 Memory Mechanisms](#41-memory-mechanisms)
   - [4.2 Autoregressive Training](#42-autoregressive-training)
@@ -60,6 +61,12 @@ This collection is updated continuously. Suggestions and pull requests are welco
 - **SceneAgent: A Multi-Agent Framework for Portable Game Scene Generation** (2026-11-13)  
   [Paper](https://arxiv.org/pdf/2611.17821) | [Project](https://xingyi-li.github.io/sceneagent/)  
   **TL;DR:** Builds portable game scenes with coordinated agents and reusable layout and content skills.
+
+### 3.4 Memory Mechanisms
+
+- **WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory** (2026-09-21)  
+  [Paper](https://arxiv.org/pdf/2609.24984) | [Project](https://drexubery.github.io/WorldCrafter/) | [Code](https://github.com/TencentARC/WorldCrafter)  
+  **TL;DR:** Uses the target camera pose to read memory tokens from past views, helping the model recover scene details when revisiting a location.
 
 ## 4 Long Video Generation
 
